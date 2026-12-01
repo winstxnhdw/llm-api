@@ -12,7 +12,7 @@ on:
 
 jobs:
   test:
-    uses: winstxnhdw/actions/.github/workflows/uv.yml@b1d05bbe75975b88a9515ff925939987a1f24db8 # main
+    uses: winstxnhdw/actions/.github/workflows/uv.yml@6528fbbbd3a5f4f1fe229b1d2288ce7589c63bb9 # main
     with:
       disable-test: true
       install-project: true
@@ -56,7 +56,7 @@ jobs:
   push:
     if: github.ref == 'refs/heads/main'
     needs: [test, build]
-    uses: winstxnhdw/actions/.github/workflows/docker-push.yml@b1d05bbe75975b88a9515ff925939987a1f24db8 # main
+    uses: winstxnhdw/actions/.github/workflows/docker-push.yml@6528fbbbd3a5f4f1fe229b1d2288ce7589c63bb9 # main
     with:
       file: Dockerfile.build
     secrets:
@@ -66,6 +66,6 @@ jobs:
 
   restart:
     needs: push
-    uses: winstxnhdw/actions/.github/workflows/spaces-restart.yml@b1d05bbe75975b88a9515ff925939987a1f24db8 # main
+    uses: winstxnhdw/actions/.github/workflows/spaces-restart.yml@6528fbbbd3a5f4f1fe229b1d2288ce7589c63bb9 # main
     secrets:
       token: ${{ secrets.HF_TOKEN }}
