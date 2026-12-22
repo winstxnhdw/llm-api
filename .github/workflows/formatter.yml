@@ -13,4 +13,4 @@ permissions:
 
 jobs:
   format:
-    uses: winstxnhdw/actions/.github/workflows/format-python.yml@b1d05bbe75975b88a9515ff925939987a1f24db8 # main
+    uses: winstxnhdw/actions/.github/workflows/format-python.yml@ce5f2bdd964f9cd43d5ae89d65abf09b66db4a99 # main
